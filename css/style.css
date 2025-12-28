@@ -1,0 +1,315 @@
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #e6e6e6;
+  overflow-x: hidden;
+}
+
+nav {
+  display: flex;
+  background-color: rgb(33, 52, 72);
+  justify-content: space-around;
+  padding: 30px 0;
+  color: lightblue;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+nav .logo {
+  font-family: "Science Gothic", sans-serif;
+  letter-spacing: 3px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  width: 30%;
+  justify-content: space-between;
+  font-family: "Bitcount Grid Single", system-ui;
+}
+
+nav ul li a {
+  color: lightblue;
+  text-decoration: none;
+  font-size: 0.8em;
+}
+
+nav ul li a:hover {
+  color: rgb(111, 160, 176);
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  height: 20px;
+  justify-content: space-between;
+  position: relative;
+}
+
+.menu-toggle input {
+  position: absolute;
+  width: 40px;
+  height: 28px;
+  left: -5px;
+  top: -3px;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background-color: lightblue;
+  border-radius: 3px;
+  transition: all 0.5s;
+}
+
+.menu-toggle span:nth-child(2) {
+  transform-origin: 0 0;
+}
+
+.menu-toggle span:nth-child(4) {
+  transform-origin: 0 100%;
+}
+
+.menu-toggle input:checked ~ span:nth-child(2) {
+  background-color: lightblue;
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+
+.menu-toggle input:checked ~ span:nth-child(4) {
+  background-color: lightblue;
+  transform: rotate(-45deg) translate(-1px, 0);
+}
+
+.menu-toggle input:checked ~ span:nth-child(3) {
+  opacity: 0;
+  transform: scale(0);
+}
+
+.home {
+  text-align: center;
+  padding-top: 250px;
+  padding-bottom: 250px;
+  padding-left: 370px;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+}
+
+.home .saya {
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  padding-left: 50px;
+  padding-bottom: 50px;
+}
+
+.home img {
+  height: 350px;
+  width: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about {
+  padding: 290px 0px;
+}
+
+.container1 h1 {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.container1 p {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.project {
+  padding: 110px 0px;
+}
+
+.container2 h1 {
+  text-align: center;
+}
+
+.kotak-tugas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 50px;
+  padding: 0px 20px;
+}
+
+.kotak-tugas .kotak1 {
+  padding: 20px;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.kotak-tugas .kotak1 img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.kotak-tugas .tugas-desk {
+  margin-top: 20px;
+}
+
+.kotak-tugas .tugas-desk p {
+  line-height: 2;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.skill {
+  padding-top: 190px;
+  padding-bottom: 150px;
+}
+
+.container3 h1 {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.container3 .logo1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+  padding-top: 200px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+button[type="submit"] {
+  background-color: rgb(33, 52, 72);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: rgb(84, 119, 146);
+}
+
+.container4 h1 {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.container4 {
+  border-radius: 5px;
+  padding: 20px;
+  width: 500px;
+}
+
+@media (max-width: 768px) {
+  .kotak-tugas {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+  width: 40%;
+  }
+
+  .home {
+    flex-direction: column;   
+    align-items: center;      
+    justify-content: center;  
+    padding-left: 0;          
+    text-align: center;
+  }
+
+  .home .poto {
+    display: flex;
+    justify-content: center;
+  }
+
+  .home img {
+    width: 250px;
+    height: 250px;
+  }
+
+  .home .saya {
+    padding-left: 0;
+    padding-top: 30px;
+    align-items: center;
+  }
+  
+}
+
+@media (max-width: 576px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  nav ul {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 80%;
+    height: 100vh;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(33, 52, 72);
+    z-index: -1;
+    transform: translate(100%);
+    transform: all 2s;
+    opacity: 0;
+  }
+
+  nav ul.slide {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .container1 {
+    padding: 0 20px;
+  }
+
+  .container1 p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .container1 h1 {
+    font-size: 1.5rem;
+  }
+
+  .container3 .logo1 {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+

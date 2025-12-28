@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Science+Gothic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <h4>Iqbal Apip</h4>
+      </div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle">
+        <input type="checkbox" />
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <section id="home" class="home">
+      <div class="poto"><img src="img/home1.jpeg" alt="aku" /></div>
+      <div class="saya">
+        <p>Halo Perkenalkan Saya</p>
+        <h2>M.IQBAL APIP ALMASYKUR</h2>
+        <p>Mahasiswa | Teknik Informatika</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container1" data-aos="fade-up" data-aos-offset="300">
+        <h1>About Me</h1>
+        <p class="tentang">
+          Halo, perkenalkan saya M. Iqbal Apip Almasykur. Saya adalah mahasiswa
+          yang punya ketertarikan pada bidang teknologi, khususnya dalam
+          pengembangan dan pemahaman sistem berbasis digital. Saya senang
+          mempelajari hal baru, mengembangkan keterampilan secara mandiri, serta
+          membangun proyek-proyek sederhana sebagai bagian dari proses belajar
+          dan pengembangan diri saya.
+        </p>
+        <p class="tentang">
+          Melalui portofolio ini, saya ingin menampilkan apa yang telah saya
+          pelajari, keterampilan yang saya miliki, serta hasil karya yang telah
+          saya kerjakan. Di luar kegiatan akademik, saya memiliki hobi membaca
+          dan berolahraga untuk menjaga keseimbangan antara pengembangan diri
+          dan kesehatan.
+        </p>
+      </div>
+    </section>
+
+    <section id="project" class="project">
+      <div class="container2" data-aos="fade-down">
+        <h1>Project</h1>
+
+        <div class="kotak-tugas">
+          <div class="kotak1" data-aos="flip-left">
+            <img src="/img/Tugas7.png" alt="tugas image" />
+            <div class="tugas-desk">
+              <h2>Bootstrap</h2>
+              <p>Mencoba membuat portofolio menggunakan Bootstrap</p>
+            </div>
+          </div>
+
+          <div class="kotak1" data-aos="flip-right">
+            <img src="/img/Tugas6.png" alt="tugas image" />
+            <div class="tugas-desk">
+              <h2>Navbar</h2>
+              <p>Mencoba membuat Navbar Responsive menggunakan Flexbox</p>
+            </div>
+          </div>
+
+          <div class="kotak1" data-aos="flip-up">
+            <img src="/img/Tugas5.png" alt="tugas image" />
+            <div class="tugas-desk">
+              <h2>Lightbox</h2>
+              <p>Mencoba Membuat Website Dengan Animasi Lightbox</p>
+            </div>
+          </div>
+
+          <div class="kotak1" data-aos="flip-down">
+            <img src="/img/Tugas4.png" alt="tugas image" />
+            <div class="tugas-desk">
+              <h2>Website Sederhana</h2>
+              <p>Mencoba embuat portofolio menggunakan Bootstrap</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skill" class="skill">
+      <div class="container3" data-aos="zoom-in-up">
+        <h1>Skill</h1>
+
+        <div class="logo1" data-aos="zoom-in-down">
+          <img src="img/logo html.png" alt="logo html" />
+          <img src="img/logo css.png" alt="logo css" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container4">
+        <h1>Contact Me</h1>
+        <form action="" name="iqbal-contact-from">
+          <label for="nama">Nama Lengkap</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Masukan Nama Anda.."
+          />
+
+          <label for="email">Email</label>
+          <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="Masukan Email Anda.."
+          />
+          <label for="pesan">Pesan</label>
+          <textarea
+            id="pesan"
+            name="pesan"
+            placeholder="Tuliskan Pesan Anda.."
+            style="height: 200px"
+          ></textarea>
+
+          <button type="submit">Kirim</button>
+        </form>
+      </div>
+    </section>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbzmCWfiuGu3LF6BKldJRcQ1WMtvtMpzj50q8y9uETcKft217f0dQS8sdbYqDaayXSMAKQ/exec";
+      const form = document.forms["iqbal-contact-from"];
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => console.log("Success!", response))
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
