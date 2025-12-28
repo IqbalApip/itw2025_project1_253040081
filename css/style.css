@@ -239,14 +239,14 @@ button[type="submit"]:hover {
   }
 
   nav ul {
-  width: 40%;
+    width: 40%;
   }
 
   .home {
-    flex-direction: column;   
-    align-items: center;      
-    justify-content: center;  
-    padding-left: 0;          
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 0;
     text-align: center;
   }
 
@@ -265,7 +265,6 @@ button[type="submit"]:hover {
     padding-top: 30px;
     align-items: center;
   }
-  
 }
 
 @media (max-width: 576px) {
@@ -312,4 +311,3 @@ button[type="submit"]:hover {
     gap: 40px;
   }
 }
-
